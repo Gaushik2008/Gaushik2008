@@ -4,13 +4,7 @@
 
 <br>
 
-<a href="https://gaushikkumarganesan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-visit-f5b301?style=for-the-badge&logo=vercel&logoColor=black&labelColor=07070a" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/gaushikkumarganesan/"><img src="https://img.shields.io/badge/LinkedIn-connect-f3efe6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=07070a" alt="LinkedIn"></a>
-<a href="mailto:gaushikkumarganesan@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-f3efe6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=07070a" alt="Email"></a>
-
-<br><br>
-
-<img src="assets/stats.svg" width="100%" alt="4 featured builds, SIH 2026 internal finalist, focus on AI, agents and software">
+[Portfolio](https://gaushikkumarganesan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gaushikkumarganesan/) · [Email](mailto:gaushikkumarganesan@gmail.com)
 
 </div>
 
@@ -18,48 +12,31 @@
 
 <img src="assets/h-about.svg" width="100%" alt="About me">
 
-I'm **Gaushik Kumar Ganesan**, a Computer Science Engineering student who turns ideas into working software. I'm drawn to the place where **software, cloud and AI** meet: agents that plan and decide, systems that see the real world, and products that make everyday work lighter.
-
-I learn by building. Most of what I know came from shipping something imperfect, finding out why it broke, and making it better.
+I'm Gaushik Kumar Ganesan, a second-year Computer Science student in Chennai. I build interfaces and AI-driven tools: a voice assistant with a face, a rocket simulator, a market-learning concept, an interactive memory scene. I was an internal finalist for Smart India Hackathon 2026.
 
 <br>
 
 <img src="assets/h-work.svg" width="100%" alt="Featured work">
 
-<table>
-<tr>
-<td width="50%"><a href="https://urban-pulse-sepia.vercel.app/"><img src="assets/card-urbanpulse.svg" alt="UrbanPulse: AI road intelligence"></a></td>
-<td width="50%"><a href="https://github.com/Gaushik2008/nitrogravity"><img src="assets/card-nitrogravity.svg" alt="NitroGravity: 3D space mission game"></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Gaushik2008/edu-tutor"><img src="assets/card-learnova.svg" alt="Learnova: adaptive learning platform"></a></td>
-<td width="50%"><a href="https://github.com/Gaushik2008/Jarvis"><img src="assets/card-jarvis.svg" alt="Jarvis: multi-agent personal AI"></a></td>
-</tr>
-</table>
+**DO.IT — Desktop AI Companion**
+A voice-controlled desktop assistant with a friendly on-screen mascot.
 
-**Also built:** [M.I.L.O](https://github.com/Gaushik2008/CraftRoutine-ai.studio) (agentic AI life organiser) · [Portfolio site](https://github.com/Gaushik2008/portfolio-claude) (single-file, hand-animated) · Financial Leakage Intelligent System
+**NitroGravity — Mission Simulator** · [live demo](https://nitrogravity.vercel.app)
+An interactive 3D rocket and space-mission simulator.
+
+**GodStocks — Market Learning Platform** · [live prototype](https://gaushik2008.github.io/Godstockss/)
+A beginner-friendly market-learning interface concept. Fintech UI, prototype stage.
+
+**MemoCraft** · [live demo](https://memocraft-wine.vercel.app/)
+An interactive web experience built around an animated memory scene.
+
+**Also built:** UrbanPulse, Jarvis, PaperTrade, ClaimBack
 
 <br>
 
 <img src="assets/h-stack.svg" width="100%" alt="The stack">
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,c,html,css&theme=dark" alt="Languages and frameworks"><br>
-<img src="https://skillicons.dev/icons?i=aws,jenkins,linux,git,github,vercel,vscode,androidstudio&theme=dark" alt="Cloud, DevOps and tools">
-
-</div>
-
-<br>
-
-<img src="assets/h-proof.svg" width="100%" alt="Proof of learning">
-
-| Issuer | Certification |
-|---|---|
-| **IBM** | Getting Started with Artificial Intelligence |
-| **Infosys Springboard** | Python Programming |
-| **HackerRank** | Java (Basic) |
-| **Unstop** | GitHub Workflow Mastery |
+Python, Java, C, JavaScript · Linux, Git, GitHub, MATLAB
 
 <br>
 
@@ -67,7 +44,7 @@ I learn by building. Most of what I know came from shipping something imperfect,
 
 ```text
 learning   cloud on AWS, CI/CD with Jenkins, how agents plan and use memory
-building   UrbanPulse, Jarvis, and the next hackathon idea
+building   the next hackathon project
 open to    internships, collaborations and hackathon teams
 ```
 
@@ -76,11 +53,5 @@ open to    internships, collaborations and hackathon teams
 <div align="center">
 
 <a href="mailto:gaushikkumarganesan@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something that matters. gaushikkumarganesan@gmail.com"></a>
-
-<br>
-
-<img src="https://img.shields.io/github/followers/Gaushik2008?style=flat-square&label=followers&color=f5b301&labelColor=07070a" alt="GitHub followers">
-<img src="https://img.shields.io/github/stars/Gaushik2008?style=flat-square&label=stars&color=f3efe6&labelColor=07070a" alt="GitHub stars">
-<img src="https://komarev.com/ghpvc/?username=Gaushik2008&style=flat-square&color=f5b301&labelColor=07070a&label=views" alt="Profile views">
 
 </div>
