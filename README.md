@@ -1,57 +1,37 @@
-<div align="center">
+# Gaushik Kumar Ganesan
 
-<a href="https://gaushikkumarganesan.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Gaushik Kumar Ganesan. Code that sees ahead."></a>
+Second-year computer science student in Chennai. I build things you can open and play with: a rocket simulator with an AI mission planner, a voxel map of my city, a stock-market learning prototype and a desktop mascot you talk to. Internal finalist, Smart India Hackathon 2026.
 
-<br>
+[Portfolio](https://gaushikkumarganesan.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/gaushikkumarganesan/) | [Email](mailto:gaushikkumarganesan@gmail.com)
 
-[Portfolio](https://gaushikkumarganesan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gaushikkumarganesan/) · [Email](mailto:gaushikkumarganesan@gmail.com)
+## Selected work
 
-</div>
+### NitroGravity, a mission simulator
 
-<br>
+<a href="https://nitrogravity.vercel.app"><img src="assets/nitrogravity.png" alt="NitroGravity landing screen: a 3D rocket on its launch pad behind the headline Launch from Earth, with surface gravity, air density and planet radius readouts."></a>
 
-<img src="assets/h-about.svg" width="100%" alt="About me">
+A 3D space-mission design game built for the NASA Space Apps Challenge. You assemble a rocket from parts and materials, launch it, and the debrief names the exact cause of success or failure. The Mission Control AI (Homingo Hack Days, Agents track) can design, check, build and fly a rocket from a plain-English brief, but the physics engine decides the outcome, not the model. Three.js, Vercel functions, NVIDIA Nemotron, Olostep. [Live demo](https://nitrogravity.vercel.app)
 
-I'm Gaushik Kumar Ganesan, a second-year Computer Science student in Chennai. I build interfaces and AI-driven tools: a voice assistant with a face, a rocket simulator, a market-learning concept, an interactive memory scene. I was an internal finalist for Smart India Hackathon 2026.
+### MemoCraft, a voxel Chennai
 
-<br>
+<a href="https://memocraft-wine.vercel.app/"><img src="assets/memocraft.png" alt="MemoCraft title screen over a voxel world: the tagline reads a living world where every memory is a glowing crystal."></a>
 
-<img src="assets/h-work.svg" width="100%" alt="Featured work">
+A Minecraft-style open world of Chennai, with real landmarks such as Chennai Central, Marina Beach and the airport at 1 block = 32 m. Every memory you plant becomes a glowing crystal that everyone in the world sees live. Hand-written WebGL2 voxel engine and a Node server with no dependencies. Source is private. [Live demo](https://memocraft-wine.vercel.app/)
 
-**DO.IT — Desktop AI Companion**
-A voice-controlled desktop assistant with a friendly on-screen mascot.
+### GodStocks, a market-learning prototype
 
-**NitroGravity — Mission Simulator** · [live demo](https://nitrogravity.vercel.app)
-An interactive 3D rocket and space-mission simulator.
+<a href="https://gaushik2008.github.io/Godstockss/"><img src="assets/godstocks.png" alt="GodStocks home screen: the headline Understand the market before you risk a rupee beside a chart of sample stocks rebased to zero, with indices and market breadth below."></a>
 
-**GodStocks — Market Learning Platform** · [live prototype](https://gaushik2008.github.io/Godstockss/)
-A beginner-friendly market-learning interface concept. Fintech UI, prototype stage.
+A front-end prototype for the Godstockss Website Upgrade Challenge 2026: watchlist and charts, stock explanations in English and Hindi, a glossary, and risk-free paper trading. It runs on generated sample data and isn't connected to any broker or exchange. [Live prototype](https://gaushik2008.github.io/Godstockss/)
 
-**MemoCraft** · [live demo](https://memocraft-wine.vercel.app/)
-An interactive web experience built around an animated memory scene.
+### DO.IT, a desktop AI companion
 
-**Also built:** UrbanPulse, Jarvis, PaperTrade, ClaimBack
+A mascot that sits on your screen, listens for the wake word "Luna" or a tap on the mic, and opens sites and apps, searches, plays music and sets timers. One web UI and core logic, wrapped in Electron for Windows and Linux and Capacitor for Android. Spoken text is never passed to a shell. Source is private.
 
-<br>
+## Also built
 
-<img src="assets/h-stack.svg" width="100%" alt="The stack">
+UrbanPulse, Jarvis, PaperTrade and ClaimBack.
 
-Python, Java, C, JavaScript · Linux, Git, GitHub, MATLAB
+## Tools
 
-<br>
-
-<img src="assets/h-now.svg" width="100%" alt="Right now">
-
-```text
-learning   cloud on AWS, CI/CD with Jenkins, how agents plan and use memory
-building   the next hackathon project
-open to    internships, collaborations and hackathon teams
-```
-
-<br>
-
-<div align="center">
-
-<a href="mailto:gaushikkumarganesan@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's build something that matters. gaushikkumarganesan@gmail.com"></a>
-
-</div>
+Python, Java, C and JavaScript, on Linux with Git and MATLAB. Currently learning AWS, CI/CD with Jenkins, and how agents plan and use memory. Open to internships, collaborations and hackathon teams.
