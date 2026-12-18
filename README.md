@@ -3,7 +3,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=640&lines=Turning+vague+ideas+into+shipped+products;5%C3%97+hackathon+finalist+and+counting;Full-stack+%7C+AI+agents+%7C+clean+UX;Currently+leveling+up.+Always.)](https://gaushikkumarganesan.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=640&lines=Turning+vague+ideas+into+shipped+products;4%C3%97+hackathon+finalist+and+counting;Full-stack+%7C+AI+agents+%7C+clean+UX;Currently+leveling+up.+Always.)](https://gaushikkumarganesan.vercel.app)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-gaushikkumarganesan.vercel.app-00E5FF?style=for-the-badge&logo=vercel&logoColor=black)](https://gaushikkumarganesan.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaushikkumarganesan/)
