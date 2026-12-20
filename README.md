@@ -53,6 +53,10 @@ Messy requirements are where projects quietly die. BriefReady takes a fuzzy clie
 
 **Team SoloLeveling** · Team Lead + Developer
 
+[**Live product →**](https://brief-ready-xi-teal.vercel.app/) · [Repo](https://github.com/Gaushik2008/BriefReady)
+
+<a href="https://brief-ready-xi-teal.vercel.app/"><img src="assets/briefready.png" alt="BriefReady results screen listing the seven brief decisions, each marked Confirmed or Missing with the client's own words as evidence" width="100%"></a>
+
   </td>
     <td width="50%" valign="top">
 
@@ -72,8 +76,6 @@ A 3D space-mission design game for NASA Space Apps. Build a rocket from parts, l
   </td>
   </tr>
 </table>
-
-**Also built:** [MemoCraft](https://memocraft-wine.vercel.app/) (a voxel Chennai in hand-written WebGL2) · [GodStocks](https://gaushik2008.github.io/Godstockss/) (market-learning prototype) · DO.IT (desktop AI companion) · UrbanPulse · Jarvis · PaperTrade · ClaimBack
 
 ---
 
