@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Gaushik Kumar G. Builder, hackathon grinder, future SDE.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b10"/><stop offset=".55" stop-color="#0d1b24"/><stop offset="1" stop-color="#12303f"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#bff6ff"/><stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/><stop offset=".5" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff6a2b" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#00e5ff" stop-opacity=".35"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowO" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff6a2b" stop-opacity=".28"/><stop offset="1" stop-color="#ff6a2b" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7fdcff" stroke-opacity=".06"/></pattern>
+    <clipPath id="round"><rect width="1200" height="340" rx="18"/></clipPath>
+    <style>
+      .sans{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+      .mono{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Courier New',monospace}
+      .t{opacity:0;animation:cyc 12s infinite}
+      .t1{animation-delay:0s}.t2{animation-delay:3s}.t3{animation-delay:6s}.t4{animation-delay:9s}
+      @keyframes cyc{0%{opacity:0;transform:translateY(8px)}4%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-8px)}}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .tw{animation:tw 3s ease-in-out infinite}
+      @keyframes tw{50%{opacity:.15}}
+      .float{animation:fl 6s ease-in-out infinite}
+      @keyframes fl{50%{transform:translateY(-8px)}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <circle cx="170" cy="60" r="260" fill="url(#glowC)"/>
+    <circle cx="1060" cy="300" r="280" fill="url(#glowO)"/>
+
+    <!-- stars -->
+    <g fill="#fff">
+      <circle class="tw" cx="90" cy="48" r="1.6"/><circle class="tw" style="animation-delay:.8s" cx="260" cy="270" r="1.2"/>
+      <circle class="tw" style="animation-delay:1.6s" cx="420" cy="36" r="1.4"/><circle class="tw" style="animation-delay:.4s" cx="760" cy="40" r="1.2"/>
+      <circle class="tw" style="animation-delay:2.2s" cx="980" cy="70" r="1.8"/><circle class="tw" style="animation-delay:1.2s" cx="1130" cy="150" r="1.3"/>
+      <circle class="tw" style="animation-delay:2.6s" cx="60" cy="210" r="1.3"/><circle class="tw" style="animation-delay:.2s" cx="880" cy="290" r="1.4"/>
+    </g>
+
+    <!-- orbit motif -->
+    <g transform="translate(1010 150)" fill="none" stroke="#00e5ff" stroke-opacity=".28">
+      <ellipse rx="150" ry="52" transform="rotate(-18)"/>
+      <ellipse rx="105" ry="36" transform="rotate(-18)" stroke-opacity=".18"/>
+      <circle r="34" fill="#0b1118" stroke="#00e5ff" stroke-opacity=".5"/>
+      <circle r="34" fill="url(#glowC)" stroke="none"/>
+      <g transform="rotate(-18)">
+        <circle r="6" fill="#ff6a2b" stroke="none">
+          <animateMotion dur="9s" repeatCount="indefinite" path="M150,0 A150,52 0 1,1 -150,0 A150,52 0 1,1 150,0"/>
+        </circle>
+        <circle r="4" fill="#00e5ff" stroke="none">
+          <animateMotion dur="6s" repeatCount="indefinite" path="M-105,0 A105,36 0 1,0 105,0 A105,36 0 1,0 -105,0"/>
+        </circle>
+      </g>
+    </g>
+
+    <!-- text -->
+    <text class="mono" x="70" y="78" font-size="15" fill="#00e5ff" letter-spacing="3">&lt;/&gt;  HELLO, WORLD. I'M</text>
+    <text class="sans" x="68" y="158" font-size="74" font-weight="800" fill="url(#name)" letter-spacing="-1">Gaushik Kumar G</text>
+    <rect x="70" y="180" width="420" height="3" rx="1.5" fill="url(#line)"/>
+    <text class="sans" x="70" y="222" font-size="19" fill="#c7d6e0" letter-spacing="4">BUILDER  ·  HACKATHON GRINDER  ·  FUTURE SDE</text>
+
+    <!-- rotating taglines -->
+    <g class="mono" font-size="20" fill="#e8f1f6">
+      <text class="t t1" x="70" y="282"><tspan fill="#ff6a2b">&gt;</tspan> turning vague ideas into shipped products<tspan class="cur" fill="#00e5ff"> █</tspan></text>
+      <text class="t t2" x="70" y="282"><tspan fill="#ff6a2b">&gt;</tspan> 4x hackathon finalist, still counting<tspan class="cur" fill="#00e5ff"> █</tspan></text>
+      <text class="t t3" x="70" y="282"><tspan fill="#ff6a2b">&gt;</tspan> full-stack | AI agents | clean UX<tspan class="cur" fill="#00e5ff"> █</tspan></text>
+      <text class="t t4" x="70" y="282"><tspan fill="#ff6a2b">&gt;</tspan> currently leveling up. always.<tspan class="cur" fill="#00e5ff"> █</tspan></text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="339" rx="18" fill="none" stroke="#7fdcff" stroke-opacity=".18"/>
+</svg>
