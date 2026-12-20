@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-<img src="assets/header.svg" width="100%" alt="Gaushik Kumar G: builder, hackathon grinder, future SDE" />
+<img src="assets/header.svg" width="100%" alt="Gaushik Kumar G: builder, hackathon grinder, orchestrator" />
 </div>
 
 <div align="center">
