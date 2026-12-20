@@ -5,7 +5,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-gaushikkumarganesan.vercel.app-00E5FF?style=for-the-badge&logo=vercel&logoColor=black)](https://gaushikkumarganesan.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-gaushikkumarganesan.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://gaushikkumarganesan.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaushikkumarganesan/)
 [![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gaushikkumarganesan@gmail.com)
 
