@@ -117,7 +117,7 @@ A 3D space-mission design game for NASA Space Apps. Build a rocket from parts, l
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Gaushik2008&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
+<img height="170" src="assets/github-stats.svg" alt="GitHub public stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gaushik2008&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=Gaushik2008&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
