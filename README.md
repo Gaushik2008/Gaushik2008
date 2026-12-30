@@ -83,10 +83,10 @@ A 3D space-mission design game for NASA Space Apps. Build a rocket from parts, l
 
 | | Hackathon | Result |
 |:-:|---|---|
-| 🥇 | **TryHackingMe '26** | Finalist · **Top 50** |
-| 🥇 | **Adaptics Open Innovation Hackathon '26** | Finalist · **Top 30** |
 | 🎯 | **HackerRank Orchestrate '26** | **#113/4,459** |
-| 🥇 | **Homingo Hack Days '26** | Shortlisted · **#85/6000+** |
+| 🥇 | **Adaptics Open Innovation Hackathon '26** | Finalist · **Top 30** |
+| 🥇 | **TryHackingMe '26** | Finalist · **Top 50** |
+| 🥇 | **Homingo Hack Days '26** | **#85/6000+** |
 | 🇮🇳 | **Smart India Hackathon 2026** | Internal Finalist |
 
 > Five hackathons, five strong finishes. The next one is the one I'm building for.
